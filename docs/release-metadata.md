@@ -1,5 +1,5 @@
 # release-metadata
 
-This schema establishes tool release metadata for jul-22-1889.
+This schema establishes tool release metadata for jul-22-821.
 
-Revision 5 refines the boundary with profile-specific defaults and examples.
+Revision 6 refines the boundary with profile-specific defaults and examples.

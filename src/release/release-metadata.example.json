@@ -1,7 +1,7 @@
 {
-  "namespace": "jul-22-1889",
+  "namespace": "jul-22-821",
   "profile": "cli_devtools",
   "boundary": "release-metadata",
-  "variant": "release-metadata-schema-v5-3",
-  "revision": 5534
+  "variant": "release-metadata-schema-v6-7",
+  "revision": 6367
 }
