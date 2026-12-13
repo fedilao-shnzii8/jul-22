@@ -1,10 +1,10 @@
 /** Example for command usage examples. */
-export function createjul223743UsageExamplesExample() {
+export function createjul226708UsageExamplesExample() {
   return {
-  "namespace": "jul-22-3743",
+  "namespace": "jul-22-6708",
   "profile": "cli_devtools",
   "boundary": "usage-examples",
-  "variant": "usage-examples-example-v5-7",
-  "revision": 5065
+  "variant": "usage-examples-example-v6-4",
+  "revision": 6749
 } as const;
 }
