@@ -1,5 +1,5 @@
 # output-envelope
 
-This schema establishes structured command output for jul-22-5056.
+This schema establishes structured command output for jul-22-8137.
 
-Revision 5 refines the boundary with profile-specific defaults and examples.
+Revision 6 refines the boundary with profile-specific defaults and examples.
