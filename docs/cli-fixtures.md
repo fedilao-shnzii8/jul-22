@@ -1,5 +1,5 @@
 # cli-fixtures
 
-This fixture establishes CLI invocation fixtures for jul-22-3746.
+This fixture establishes CLI invocation fixtures for jul-22-157.
 
-Revision 6 refines the boundary with profile-specific defaults and examples.
+Revision 7 refines the boundary with profile-specific defaults and examples.
