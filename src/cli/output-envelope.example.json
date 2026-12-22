@@ -1,7 +1,7 @@
 {
-  "namespace": "jul-22-8137",
+  "namespace": "jul-22-8738",
   "profile": "cli_devtools",
   "boundary": "output-envelope",
-  "variant": "output-envelope-schema-v6-2",
-  "revision": 6077
+  "variant": "output-envelope-schema-v7-4",
+  "revision": 7876
 }
