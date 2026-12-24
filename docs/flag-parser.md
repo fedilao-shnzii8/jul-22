@@ -1,5 +1,5 @@
 # flag-parser
 
-This types establishes command flag parsing for jul-22-8793.
+This types establishes command flag parsing for jul-22-4505.
 
-Revision 6 refines the boundary with profile-specific defaults and examples.
+Revision 7 refines the boundary with profile-specific defaults and examples.
