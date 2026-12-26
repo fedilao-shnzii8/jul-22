@@ -1,9 +1,9 @@
 {
-  "namespace": "jul-22-7299",
+  "namespace": "jul-22-8523",
   "profile": "cli_devtools",
   "boundary": "workspace-config",
-  "variant": "workspace-config-config-v6-7",
-  "revision": 6139,
+  "variant": "workspace-config-config-v7-1",
+  "revision": 7731,
   "enabled": true,
   "mode": "balanced"
 }
