@@ -1,12 +1,12 @@
 [
   {
-    "id": "jul-22-2506-primary",
+    "id": "jul-22-1434-primary",
     "state": "ready",
-    "revision": 7059
+    "revision": 8969
   },
   {
-    "id": "jul-22-2506-empty",
+    "id": "jul-22-1434-empty",
     "state": "empty",
-    "revision": 7060
+    "revision": 8970
   }
 ]
